@@ -1,0 +1,1 @@
+IR output will be generated here when you run: ./compiler test/sample1.dsl
